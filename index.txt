@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mariana Bianchini | Nutricionista</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            mariana: {
+              bg: '#fbfaf7', /* Off-white Orgânico e Acolhedor */
+              card: '#f4f1eb', /* Areia Suave */
+              brand: '#6b705c', /* Verde Oliva / Constância */
+              brandHover: '#555949',
+              accent: '#b7b7a4', /* Sálvia Atemporal */
+              text: '#283618', /* Verde Escuro Profundo / Alta Autoridade */
+              muted: '#6c584c' /* Marrom Terroso Suave */
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .text-gradient { background: linear-gradient(to right, #6b705c, #a3b18a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="bg-mariana-bg text-mariana-text font-sans antialiased selection:bg-mariana-brand/10 selection:text-mariana-brand">
+
+  <header class="fixed top-0 w-full z-50 bg-[#fbfaf7]/80 backdrop-blur-md border-b border-mariana-brand/5">
+    <div class="max-w-7xl mx-auto px-6 sm:px-12 h-24 flex items-center justify-between">
+      <div class="text-xl font-bold tracking-tight text-mariana-text">
+        Mariana Bianchini <span class="text-mariana-accent text-xs block font-medium tracking-wider normal-case">Nutricionista • CRN1 28713</span>
+      </div>
+      <a href="https://api.whatsapp.com/send/?phone=5562982761115&text&type=phone_number&app_absent=0" target="_blank" class="bg-mariana-brand hover:bg-mariana-brandHover text-white text-xs sm:text-sm font-semibold px-6 py-3 rounded-full tracking-wide transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-sm">
+        Agendar Consulta
+      </a>
+    </div>
+  </header>
+
+  <section class="pt-32 pb-20 lg:pt-40 lg:pb-24 px-6 max-w-7xl mx-auto min-h-screen flex flex-col justify-center items-center">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center w-full">
+      
+      <div class="reveal active text-center lg:text-left lg:col-span-7">
+        <span class="inline-block bg-mariana-brand/5 text-mariana-brand border border-mariana-brand/10 text-xs sm:text-sm font-medium tracking-wider px-5 py-2 rounded-full mb-6">
+          Emagrecimento • Equilíbrio • Constância
+        </span>
+        
+        <h1 class="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-mariana-text leading-[1.15] mb-6 max-w-2xl mx-auto lg:mx-0">
+          Transforme sua rotina através do equilíbrio e da <span class="text-gradient inline-block lg:block">constância real.</span>
+        </h1>
+        
+        <p class="text-mariana-muted text-base sm:text-lg lg:text-xl mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          Esqueça as restrições severas que te fazem desistir na primeira semana. Descubra como emagrecer de forma sustentável, recuperando sua autoestima sem abrir mão do prazer de viver bem.
+        </p>
+        
+        <div class="mb-4 lg:mb-0">
+          <a href="https://api.whatsapp.com/send/?phone=5562982761115&text&type=phone_number&app_absent=0" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto gap-3 bg-mariana-brand hover:bg-mariana-brandHover text-white font-semibold text-base tracking-wide px-10 py-5 rounded-full shadow-lg shadow-mariana-brand/10 transition-all duration-300 transform hover:-translate-y-0.5">
+            <i data-lucide="calendar" class="w-5 h-5"></i> Agendar Minha Consulta Exclusiva
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal active flex justify-center lg:justify-end lg:col-span-5 mb-6 lg:mb-0">
+        <div class="relative inline-block">
+          <div class="absolute inset-0 bg-mariana-accent/5 rounded-full blur-3xl pointer-events-none"></div>
+          <img 
+            src="mariana-bianchini.webp" 
+            alt="Mariana Bianchini" 
+            class="relative mx-auto w-64 h-64 sm:w-80 sm:h-80 lg:w-[380px] lg:h-[380px] xl:w-[420px] xl:h-[420px] rounded-full object-cover border-8 border-white shadow-xl transition-transform duration-500 hover:scale-102"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-32 px-6 bg-mariana-card border-y border-mariana-brand/5">
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="reveal max-w-2xl mx-auto mb-20">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6 text-mariana-text">
+          Por que manter o peso ideal parece <span class="text-mariana-brand">tão difícil?</span>
+        </h2>
+        <p class="text-mariana-muted text-lg leading-relaxed">
+          O erro comum não é a falta de força de vontade, mas tentar seguir planos inflexíveis que não consideram sua rotina e a dinâmica real do seu dia a dia.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+        <div class="reveal bg-[#fbfaf7] p-10 rounded-2xl border border-mariana-brand/5 shadow-sm group hover:border-mariana-accent/40 transition-all">
+          <div class="w-12 h-12 rounded-full bg-mariana-accent/10 text-mariana-brand flex items-center justify-center mb-6">
+            <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-mariana-text">O Ciclo das Dietas Restritivas</h3>
+          <p class="text-mariana-muted leading-relaxed">Você começa cortando tudo, perde peso rápido, mas a ansiedade acumula. Em pouco tempo, o cansaço vence e você recupera tudo o que perdeu. Falta uma base sólida e viável.</p>
+        </div>
+
+        <div class="reveal bg-[#fbfaf7] p-10 rounded-2xl border border-mariana-brand/5 shadow-sm group hover:border-mariana-accent/40 transition-all">
+          <div class="w-12 h-12 rounded-full bg-mariana-accent/10 text-mariana-brand flex items-center justify-center mb-6">
+            <i data-lucide="trending-down" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-mariana-text">Falta de Constância</h3>
+          <p class="text-mariana-muted leading-relaxed">A dificuldade em manter a disciplina por mais de duas semanas seguidas. O segredo da constância não é ser perfeita todos os dias, mas sim saber como reajustar a rota sem abandonar o processo.</p>
+        </div>
+
+        <div class="reveal bg-[#fbfaf7] p-10 rounded-2xl border border-mariana-brand/5 shadow-sm group hover:border-mariana-accent/40 transition-all">
+          <div class="w-12 h-12 rounded-full bg-mariana-accent/10 text-mariana-brand flex items-center justify-center mb-6">
+            <i data-lucide="smile" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4 text-mariana-text">Perda do Prazer de Comer</h3>
+          <p class="text-mariana-muted leading-relaxed">Viver com culpa ao comer o que gosta ou achar que para ter saúde é obrigatório viver isolada socialmente. Nutrição inteligente une metas estéticas com paz mental.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 max-w-5xl mx-auto">
+    <div class="reveal text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6 text-mariana-text">
+        Resultados duradouros <span class="text-mariana-brand">exigem alicerces firmes</span>
+      </h2>
+      <p class="text-mariana-muted text-lg leading-relaxed">
+        Soluções imediatistas geram apenas frustração. Construir um corpo saudável e em forma é um processo de cultivo diário.
+      </p>
+    </div>
+
+    <div class="space-y-6">
+      <div class="reveal flex flex-col sm:flex-row items-start gap-6 bg-stone-100 p-8 rounded-2xl border border-mariana-brand/10">
+        <div class="w-10 h-10 rounded-full bg-mariana-accent/10 text-mariana-brand flex items-center justify-center shrink-0 mx-auto sm:mx-0">
+          <i data-lucide="alert-circle" class="w-5 h-5"></i>
+        </div>
+        <div class="text-center sm:text-left">
+          <h3 class="text-lg font-semibold text-mariana-text mb-2">A armadilha do foco exclusivo no peso</h3>
+          <p class="text-mariana-muted text-sm sm:text-base">Mudar números na balança à custa de vitalidade e bem-estar destrói sua saúde. O foco deve estar na composição corporal correta, energia e preservação de saúde.</p>
+        </div>
+      </div>
+
+      <div class="reveal flex flex-col sm:flex-row items-start gap-6 bg-stone-100 p-8 rounded-2xl border border-mariana-brand/10">
+        <div class="w-10 h-10 rounded-full bg-mariana-accent/10 text-mariana-brand flex items-center justify-center shrink-0 mx-auto sm:mx-0">
+          <i data-lucide="heart" class="w-5 h-5"></i>
+        </div>
+        <div class="text-center sm:text-left">
+          <h3 class="text-lg font-semibold text-mariana-text mb-2">Desconsiderar o equilíbrio integrativo</h3>
+          <p class="text-mariana-muted text-sm sm:text-base">Sua alimentação precisa conversar com suas emoções, sua rotina de trabalho e sua espiritualidade/valores. Quando há sinergia, o plano flui naturalmente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 bg-mariana-card border-y border-mariana-brand/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        
+        <div class="reveal order-2 md:order-1 bg-[#fbfaf7] p-10 sm:p-12 rounded-2xl border border-mariana-brand/5 shadow-sm relative overflow-hidden">
+          <h4 class="text-xl font-bold mb-8 text-mariana-brand">Pilares do Acompanhamento</h4>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-mariana-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-mariana-text/90"><strong>Plano Alimentar Individualizado:</strong> Cardápios pensados para os seus gostos, cultura e objetivos individuais.</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-mariana-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-mariana-text/90"><strong>Constância Sem Neurose:</strong> Ferramentas comportamentais para blindar sua mente contra o efeito sanfona.</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="mt-1 bg-mariana-brand text-white rounded-full p-1"><i data-lucide="check" class="w-3.5 h-3.5 text-white"></i></div>
+              <p class="text-mariana-text/90"><strong>Foco na Saúde Integral:</strong> Respeito à sua biologia, metabolismo e princípios para uma evolução genuína.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="order-1 md:order-2 space-y-8">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6 text-mariana-text">
+              Uma jornada guiada por <span class="text-gradient">ciência, empatia e clareza.</span>
+            </h2>
+            <p class="text-mariana-muted text-lg leading-relaxed">
+              Minha conduta profissional se baseia em acolher a sua realidade atual e construir um caminho seguro até onde você deseja chegar. Sem julgamentos, com metas claras e suporte contínuo para que você nunca se sinta sozinha no processo.
+            </p>
+          </div>
+          
+          <div class="reveal flex gap-5 items-start">
+            <div class="w-12 h-12 rounded-full bg-mariana-brand/5 text-mariana-brand flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold mb-1 text-mariana-text">Atendimento Goiânia & Online</h3>
+              <p class="text-mariana-muted text-sm sm:text-base">Consultas presenciais estruturadas no mais alto padrão em Goiânia - GO e acompanhamento digital completo para todo o Brasil.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 max-w-6xl mx-auto">
+    <div class="reveal text-center max-w-2xl mx-auto mb-20">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4 text-mariana-text">
+        Este acompanhamento é <span class="text-mariana-brand">para você?</span>
+      </h2>
+      <p class="text-mariana-muted text-base sm:text-lg">
+        Alinhamento ideal para quem busca reeducação de verdade e não aceita mais fórmulas mágicas temporárias.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div class="reveal bg-mariana-card p-8 rounded-2xl border border-mariana-brand/5">
+        <h3 class="text-lg font-bold text-mariana-brand uppercase tracking-wider mb-6 flex items-center gap-2">
+          <i data-lucide="check-circle" class="w-5 h-5"></i> Perfeito se você busca:
+        </h3>
+        <ul class="space-y-4 text-sm sm:text-base text-mariana-muted">
+          <li class="flex items-start gap-2">✔ Emagrecimento saudável focado na mudança de hábitos definitiva.</li>
+          <li class="flex items-start gap-2">✔ Aprender a comer sem culpa, mantendo o convívio social ativo.</li>
+          <li class="flex items-start gap-2">✔ Um método prático que se integra facilmente à sua rotina corrida.</li>
+          <li class="flex items-start gap-2">✔ Ganho de constância e disciplina através de metas reais e progressivas.</li>
+        </ul>
+      </div>
+
+      <div class="reveal bg-mariana-card p-8 rounded-2xl border border-black/5 opacity-75">
+        <h3 class="text-lg font-bold text-gray-500 uppercase tracking-wider mb-6 flex items-center gap-2">
+          <i data-lucide="x-circle" class="w-5 h-5 text-gray-400"></i> Não serve se você procura:
+        </h3>
+        <ul class="space-y-4 text-sm sm:text-base text-mariana-muted">
+          <li class="flex items-start gap-2">✕ Dietas milagrosas de gaveta ou shakes para substituir refeições de verdade.</li>
+          <li class="flex items-start gap-2">✕ Uma lista rígida de proibições que ignora suas preferências pessoais.</li>
+          <li class="flex items-start gap-2">✕ Resultados imediatos sem disposição para construir hábitos duradouros.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 bg-mariana-card text-center border-t border-mariana-brand/5">
+    <div class="reveal max-w-3xl mx-auto">
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-8 leading-tight text-mariana-text">
+        Dê o primeiro passo para a sua <span class="text-mariana-brand">mudança definitiva.</span>
+      </h2>
+      <p class="text-mariana-muted text-lg sm:text-xl mb-12 leading-relaxed">
+        Sua saúde merece um direcionamento exclusivo e cuidadoso. Clique no botão abaixo para conversar com o meu suporte via WhatsApp e agendar a sua consulta.
+      </p>
+
+      <div class="flex flex-col items-center gap-4">
+        <a href="https://api.whatsapp.com/send/?phone=5562982761115&text&type=phone_number&app_absent=0" target="_blank" class="inline-flex items-center gap-3 bg-mariana-brand hover:bg-mariana-brandHover text-white font-semibold text-base tracking-wide px-12 py-5 rounded-full shadow-lg shadow-mariana-brand/10 transition-all duration-300 transform hover:-translate-y-0.5">
+          <i data-lucide="message-square" class="w-5 h-5"></i> Agendar Minha Consulta via WhatsApp
+        </a>
+        <div class="flex items-center gap-2 text-mariana-brand text-xs uppercase tracking-wider font-semibold mt-2">
+          <span class="w-1.5 h-1.5 bg-mariana-brand rounded-full animate-ping"></span>
+          Consultório Presencial em Goiânia e Consultas Online
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 text-center text-xs text-mariana-muted bg-[#fbfaf7] border-t border-mariana-brand/5">
+    <p>&copy; 2026 Mariana Bianchini | Nutricionista | Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { 
+        if(e.isIntersecting) { 
+          e.target.classList.add('active'); 
+          observer.unobserve(e.target); 
+        } 
+      });
+    }, { threshold: 0.1 });
+    
+    reveals.forEach(r => observer.observe(r));
+  </script>
+</body>
+</html>
